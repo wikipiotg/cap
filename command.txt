@@ -1,0 +1,1 @@
+python2 avbtool add_hash_footer --image magisk_boot.img --partition_name boot --partition_size 36700160 --key rsa4096_vbmeta.pem --algorithm SHA256_RSA4096
